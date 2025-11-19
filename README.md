@@ -1,6 +1,6 @@
-# Aahaas Frontend (React + Vite + Tailwind)
+# Frontend (React + Vite + Tailwind)
 
-Responsive product listing that consumes the Aahaas Laravel API.
+Responsive product listing that consumes Node.js API.
 
 ## Requirements
 - Node.js >= 18
